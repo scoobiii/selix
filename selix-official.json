@@ -7,10 +7,10 @@
     "provider": "Banco Central do Brasil",
     "series": 432,
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados",
-    "observation_date": "03/11/2026"
+    "observation_date": "12/12/2026"
   },
-  "snapshot_created_at": "2026-11-03T03:19:06Z",
-  "fetched_at": "2026-11-03T03:19:06.910513Z",
+  "snapshot_created_at": "2026-12-12T10:23:51Z",
+  "fetched_at": "2026-12-12T10:23:51.733415Z",
   "model": {
     "selic_ideal_snapshot": 8.25
   },
@@ -19,5 +19,5 @@
     "diferencial_snapshot_pp": 5.5
   },
   "provenance": "runtime:BCB SGS 432",
-  "content_sha256": "173b47ba42332ae6441a5396c4d766f97c54a314cf71201615467b7d42a1710d"
+  "content_sha256": "44c7102554cbaba56f75d535ab15a70337c50b944cf4a86f085e4ab824095be4"
 }
